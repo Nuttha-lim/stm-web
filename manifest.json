@@ -1,11 +1,11 @@
 {
-    "name": "smart_task_app",
-    "short_name": "smart_task_app",
+    "name": "Smart Task Manager",
+    "short_name": "STM",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#FFF9F2",
+    "theme_color": "#35304B",
+    "description": "จดงาน เช็กพลังงาน และวางแผนแต่ละวันตามเวลาที่มี",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
